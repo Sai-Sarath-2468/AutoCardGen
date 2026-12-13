@@ -10,4 +10,6 @@ public interface VirtualCardRepository
         extends JpaRepository<VirtualCard, Long> {
 
     boolean existsByApplicationId(Long applicationId);
+
+    boolean existsByCardNumber(String cardNumber);
 }
